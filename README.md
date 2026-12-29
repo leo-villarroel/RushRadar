@@ -14,8 +14,9 @@ Análisis y pronóstico de demanda para **21 restaurantes en París** que operan
 
 ## Vista previa
 
-* **Dashboard interactivo (insights adicionales y exploración por local):** [Abrir reporte en Looker Studio](https://datastudio.google.com/reporting/44538715-8475-45eb-b6f2-6ce7ed5e9582/page/p_xvevrwfq9d)
-* `[PENDIENTE: insertar captura del dashboard — assets/dashboard_overview.png]`
+**Dashboard interactivo (insights adicionales y exploración por local):** [Abrir reporte en Looker Studio](https://datastudio.google.com/reporting/44538715-8475-45eb-b6f2-6ce7ed5e9582/page/p_xvevrwfq9d)
+<img width="543" height="398" alt="dashboard_overview" src="https://github.com/user-attachments/assets/c4a086f4-6af9-4890-a2e9-0e64781432d7" />
+
 * `[PENDIENTE: insertar gráfico de curva horaria y escalamiento de mozos (H1) — assets/h1_escalamiento_5281.png]`
 * `[PENDIENTE: insertar mapa de calor por día y turno (H3) — assets/h3_heatmap_turnos.png]`
 

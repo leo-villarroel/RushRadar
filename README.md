@@ -42,7 +42,6 @@ Los restaurantes que usan Tiller carecen de una herramienta para anticipar sus p
 Los datos provienen del sistema POS **Tiller** (París) e incluyen **21 locales**: **12 de salón**, **3 híbridos** y **6 take-away**. El histórico transaccional abarca del **2015-10-22 al 2020-02-29** (corte previo a la pandemia en Francia); `dim_calendar` se extiende hasta el **2020-12-31** para proyecciones.
 
 * **Tablas fuente en BigQuery (`mi_proyecto.tiller`):** `order_data`, `order_line`, `payment_data`, `store_data`.
-* **Volumen total de órdenes limpias:** `[PENDIENTE: nº exacto de órdenes válidas]` | **Catálogo:** más de 400 productos únicos (`5,455` combinaciones tienda-producto).
 
 ### Marts analíticos y dimensiones (`data/*.parquet`, 5,1 MB total)
 
